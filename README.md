@@ -30,7 +30,7 @@ The distance screen shows `No Echo` when the sensor times out. A failed DHT11 re
 
 ## Related builds
 
-[DHT11 Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-DHT11-Temperature-Humidity-Monitor) and [Ultrasonic Distance Measurement](https://github.com/surajrawatdavstudent-creator/arduino-ultrasonic-distance-measurement) show the individual sensor experiments. The [Smart Security Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-Smart-Security-Monitoring-System) adds a keypad and access feedback.
+The [Smart Security Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-Smart-Security-Monitoring-System) adds a keypad and access feedback.
 
 ## License
 
