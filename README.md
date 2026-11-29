@@ -2,7 +2,13 @@
 
 An Arduino Uno combines temperature, relative humidity and distance sensing on one 16×2 LCD. The display alternates between the DHT11 readings and HC-SR04 distance about every two seconds.
 
-[Build photo 1](media/prototype-01.jpeg) · [Build photo 2](media/prototype-02.jpeg) · [Build photo 3](media/prototype-03.jpeg) · [Build photo 4](media/prototype-04.jpeg)
+![Built Arduino monitor with LCD and sensors](media/prototype-01.jpeg)
+
+[Sensor-side view](media/prototype-03.jpeg) · [Overhead wiring photo](media/prototype-04.jpeg)
+
+## How it works
+
+![DHT11 and HC-SR04 readings alternate on a single LCD](docs/project-flow.svg)
 
 ## Hardware
 
@@ -12,7 +18,7 @@ An Arduino Uno combines temperature, relative humidity and distance sensing on o
 | HC-SR04 | TRIG → D8, ECHO → D9 |
 | 16×2 parallel LCD | RS → D12, E → D11, D4–D7 → D5, D4, D3, D2 |
 
-[Wiring diagram](hardware/wiring-diagram.png)
+[Full pin-by-pin wiring guide](hardware/pinout.md)
 
 ## Run the sketch
 
